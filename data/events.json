@@ -1,0 +1,260 @@
+{
+  "positive": [
+    {
+      "name": "Velocity Boost",
+      "description": "The coffee is strong and the requirements are clear. Today is a good day.",
+      "effect": "Take 2 tokens of your choice from IT Chapter (set aside)"
+    },
+    {
+      "name": "Focused Work",
+      "description": "Noise-canceling headphones on. Slack notifications off. Let's do this.",
+      "effect": "Take 2 tokens of your choice from IT Chapter (set aside)"
+    },
+    {
+      "name": "Feature Discovery",
+      "description": "While cleaning up old tickets, you found a half-finished feature that's actually useful.",
+      "effect": "Draw 1 Feature card (if under hand limit)"
+    },
+    {
+      "name": "Planning Session",
+      "description": "For once, the planning meeting ended early and everyone knows what to do.",
+      "effect": "Draw 1 Feature card (if under hand limit)"
+    },
+    {
+      "name": "Clean Code",
+      "description": "You finally have time to fix that thing that's been bothering you for months.",
+      "effect": "Clear 1 Tech Debt from any of your features for free"
+    },
+    {
+      "name": "Refactoring",
+      "description": "\"I'll just clean this up real quick\" — and for once, it actually worked.",
+      "effect": "Clear 1 Tech Debt from any of your features for free"
+    },
+    {
+      "name": "Lucky Draw",
+      "description": "The intern accidentally solved a problem that stumped seniors for weeks.",
+      "effect": "Take 3 tokens of your choice from IT Chapter (set aside)"
+    },
+    {
+      "name": "Cross-Training",
+      "description": "Lunch-and-learn session! Free pizza AND you learned something useful.",
+      "effect": "Take 1 token of each of 2 different types from IT Chapter (set aside)"
+    },
+    {
+      "name": "Stakeholder Approval",
+      "description": "\"This is exactly what I asked for!\" Wait, did a stakeholder just say that?",
+      "effect": "Your next completed feature this turn scores +2 points"
+    },
+    {
+      "name": "Team Morale",
+      "description": "Someone brought donuts. Productivity mysteriously increased.",
+      "effect": "Take 2 tokens of your choice from IT Chapter (set aside)"
+    },
+    {
+      "name": "Good Reviews",
+      "description": "Your PR got approved on the first try. Screenshot it—no one will believe you.",
+      "effect": "You cannot receive Tech Debt from Code Review this turn"
+    },
+    {
+      "name": "Resource Surplus",
+      "description": "Budget approved! New hires incoming. The team is actually fully staffed.",
+      "effect": "Take 1 token of each type (FE, BE, DB, DO) from IT Chapter (set aside)"
+    },
+    {
+      "name": "Backlog Grooming",
+      "description": "Time to dust off those tickets that have been \"next sprint\" for six months.",
+      "effect": "Look at top 3 Feature cards: take 1, put remaining 2 back in any order"
+    },
+    {
+      "name": "Technical Excellence",
+      "description": "Your solution was so elegant, even the architect nodded approvingly.",
+      "effect": "Your next completed feature this turn is worth +1 point"
+    },
+    {
+      "name": "Pair Programming",
+      "description": "Two keyboards, one screen, zero ego. Magic happens.",
+      "effect": "You and 1 opponent each take 2 tokens of your choice from IT Chapter"
+    },
+    {
+      "name": "Knowledge Share",
+      "description": "The senior dev finally documented their code. Mark your calendars.",
+      "effect": "Take 2 tokens of any single type from IT Chapter (set aside)"
+    },
+    {
+      "name": "Coffee Break",
+      "description": "The best ideas happen at the coffee machine. This is a scientific fact.",
+      "effect": "Take 1 token per completed feature you have (max 3)"
+    },
+    {
+      "name": "Goal Met",
+      "description": "Sprint goal achieved! Time to update LinkedIn about your \"impact.\"",
+      "effect": "Score 1 Story Point immediately"
+    }
+  ],
+  "challenge": [
+    {
+      "name": "Context Switch",
+      "description": "\"Can you jump on this quick call?\" There goes your flow state.",
+      "effect": "Return 1 Velocity token to IT Chapter"
+    },
+    {
+      "name": "Meeting Overhead",
+      "description": "This meeting could have been an email. This email could have been nothing.",
+      "effect": "Return 1 Velocity token to IT Chapter"
+    },
+    {
+      "name": "Shifting Requirements",
+      "description": "\"Actually, can we make it do the opposite of what we agreed?\"",
+      "effect": "Choose 1 in-progress feature. Return 1 invested token to IT Chapter"
+    },
+    {
+      "name": "Priority Shift",
+      "description": "Everything is Priority 1. Which means nothing is Priority 1.",
+      "effect": "Return 1 Feature card from your hand to the bottom of the deck"
+    },
+    {
+      "name": "Resource Crunch",
+      "description": "Hiring freeze. Budget cuts. Make do with what you have.",
+      "effect": "You cannot take tokens from IT Chapter this turn (except Refill)"
+    },
+    {
+      "name": "Dependency Issue",
+      "description": "Blocked by another team. Their sprint ends next month. Good luck.",
+      "effect": "You cannot start Complex or Epic features this turn"
+    },
+    {
+      "name": "Technical Review",
+      "description": "Security audit incoming. Everyone look busy and compliant.",
+      "effect": "Skip your Trading phase this turn"
+    },
+    {
+      "name": "Blocked",
+      "description": "Your feature depends on an API that's \"temporarily\" unavailable.",
+      "effect": "Choose 1 in-progress feature: it cannot be completed this turn (unless Persistent)"
+    },
+    {
+      "name": "Communication Gap",
+      "description": "The Slack message was sent. The Slack message was not read.",
+      "effect": "You cannot trade with other players this turn"
+    },
+    {
+      "name": "Environment Issues",
+      "description": "Works on prod. Doesn't work on staging. Nobody knows why.",
+      "effect": "You only take 1 token (instead of 2) during Refill this turn"
+    },
+    {
+      "name": "Distraction",
+      "description": "Your phone buzzed. You checked it. An hour disappeared.",
+      "effect": "Your hand limit is 8 this turn. Discard down to 8 if over"
+    },
+    {
+      "name": "Legacy Code",
+      "description": "\"I didn't write this, but now it's my problem.\" — Every developer ever.",
+      "effect": "Your next completed feature this turn is worth -1 point (minimum 1)"
+    }
+  ],
+  "catchup": [
+    {
+      "name": "Underdog Boost",
+      "description": "The quiet team that everyone underestimated just got a second wind.",
+      "effect": "Player(s) with fewest Story Points take 4 tokens of their choice"
+    },
+    {
+      "name": "Mentorship",
+      "description": "A senior dev noticed you struggling and actually helped. Rare but beautiful.",
+      "effect": "Player(s) with fewest Story Points may clear 1 Tech Debt for free"
+    },
+    {
+      "name": "Fresh Start",
+      "description": "New sprint, clean slate. Past failures are just \"learning experiences.\"",
+      "effect": "Player(s) with fewest completed features draw 2 Feature cards"
+    },
+    {
+      "name": "Mentor Support",
+      "description": "Sometimes the most tangled codebases get the most attention.",
+      "effect": "Player(s) with most Tech Debt may clear 1 Tech Debt for free"
+    },
+    {
+      "name": "Rally",
+      "description": "Down but not out. Time to prove the burndown chart wrong.",
+      "effect": "If you are 10+ points behind the leader, score 3 points immediately"
+    },
+    {
+      "name": "Fresh Perspective",
+      "description": "New eyes on old problems. Sometimes falling behind means seeing things differently.",
+      "effect": "If you are 8+ points behind the leader, draw 2 Feature cards"
+    },
+    {
+      "name": "Learning",
+      "description": "Failure is the best teacher. Also the most annoying one.",
+      "effect": "Player(s) with fewest features: next feature completed is worth +2"
+    },
+    {
+      "name": "Team Support",
+      "description": "\"Hey, I noticed you're behind. Take some of my bandwidth.\"",
+      "effect": "If behind the leader, take 1 random token from the leader"
+    },
+    {
+      "name": "Lucky Break",
+      "description": "Even the worst sprint eventually ends. Sometimes the universe throws you a bone.",
+      "effect": "No completed features? Complete 1 Trivial/Small free, or take 3 tokens"
+    },
+    {
+      "name": "Determination",
+      "description": "You've been counted out before. Time to make the comeback story.",
+      "effect": "If trailing (not first), take tokens until you have 6 in hand"
+    }
+  ],
+  "pacing": [
+    {
+      "name": "Sprint Deadline",
+      "description": "The sprint ends NOW. Ship it or shelve it. No extensions.",
+      "effect": "All players must complete or roll back any features at their time limit now"
+    },
+    {
+      "name": "Crunch Time",
+      "description": "All hands on deck. Sleep is optional. Quality is... negotiable.",
+      "effect": "All players may complete one feature with 1 fewer token (min 1)"
+    },
+    {
+      "name": "Demo Day",
+      "description": "Time to show stakeholders what you've built. Pray the demo gods are merciful.",
+      "effect": "All players score +1 per completed feature they have (max +3)"
+    },
+    {
+      "name": "Release Deadline",
+      "description": "The big launch is coming. Go big or go home.",
+      "effect": "Complex and Epic features completed this iteration are worth +2"
+    },
+    {
+      "name": "Market Pressure",
+      "description": "Competitor just shipped something similar. Quick wins matter now.",
+      "effect": "Simple features completed this iteration are worth +1"
+    },
+    {
+      "name": "Sprint Review",
+      "description": "Let's see who actually delivered this sprint. Numbers don't lie.",
+      "effect": "Player with most completed features takes 3 tokens. Ties: all take 3"
+    },
+    {
+      "name": "Technical Debt Amnesty",
+      "description": "Management finally approved time to fix things. It's a miracle.",
+      "effect": "All players may clear 1 Tech Debt for free"
+    },
+    {
+      "name": "Final Push",
+      "description": "End of quarter. All metrics matter. Leave nothing on the table.",
+      "effect": "All players take 3 tokens of their choice from IT Chapter"
+    },
+    {
+      "name": "All Hands",
+      "description": "Company all-hands meeting! Morale boost and free swag for everyone.",
+      "effect": "All players take 2 tokens of their choice from IT Chapter"
+    },
+    {
+      "name": "Victory Push",
+      "description": "Someone's close to winning. The race is heating up.",
+      "effect": "If any player has 35+ points, all players take 3 tokens"
+    }
+  ]
+}

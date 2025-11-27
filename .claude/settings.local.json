@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss init:*)",
+      "Bash(npm run build:*)",
+      "Bash(timeout 10 npm run dev)",
+      "Bash(sed:*)",
+      "Bash(grep:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 5 npm run dev)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

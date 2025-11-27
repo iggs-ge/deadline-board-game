@@ -1,0 +1,654 @@
+{
+  "trivial": [
+    {
+      "name": "Bug Fix",
+      "points": 1,
+      "cost": ["Any"],
+      "typeBadge": [],
+      "ability": null,
+      "description": "\"It's not a bug, it's a—\" No, it's definitely a bug."
+    },
+    {
+      "name": "Typo Correction", 
+      "points": 1,
+      "cost": ["Any"],
+      "typeBadge": [],
+      "ability": null,
+      "description": "The difference between \"user\" and \"loser\" is just one character."
+    },
+    {
+      "name": "Config Update",
+      "points": 1,
+      "cost": ["Any"],
+      "typeBadge": [],
+      "ability": "Momentum",
+      "description": "Changed a 0 to a 1. Deployed to production. Called it a day."
+    },
+    {
+      "name": "Comment Cleanup",
+      "points": 1,
+      "cost": ["Any"],
+      "typeBadge": [],
+      "ability": null,
+      "description": "Removing TODO comments from 2019. They're not getting done."
+    },
+    {
+      "name": "Log Message",
+      "points": 1,
+      "cost": ["Any"],
+      "typeBadge": [],
+      "ability": null,
+      "description": "Future you will thank present you. Or curse you. Depends on the message."
+    },
+    {
+      "name": "Version Bump",
+      "points": 1,
+      "cost": ["Any"],
+      "typeBadge": [],
+      "ability": null,
+      "description": "From 1.0.0 to 1.0.1. Progress is progress."
+    },
+    {
+      "name": "README Update",
+      "points": 1,
+      "cost": ["Any"],
+      "typeBadge": [],
+      "ability": "Knowledge Transfer",
+      "description": "\"Installation: It should just work.\" Documentation complete."
+    },
+    {
+      "name": "CSS Tweak",
+      "points": 1,
+      "cost": ["Front-End"],
+      "typeBadge": ["Front-End"],
+      "ability": "N/A",
+      "description": "Moved a button 2 pixels to the left. Design is finally happy."
+    },
+    {
+      "name": "Query Fix",
+      "points": 1,
+      "cost": ["Database"],
+      "typeBadge": ["Database"],
+      "ability": "N/A",
+      "description": "Added an index. Query time dropped from 30 seconds to 30 milliseconds."
+    },
+    {
+      "name": "Script Patch",
+      "points": 1,
+      "cost": ["DevOps"],
+      "typeBadge": ["DevOps"],
+      "ability": "N/A",
+      "description": "The cron job that breaks every Monday is now fixed. Until Tuesday."
+    }
+  ],
+  "small": [
+    {
+      "name": "Login Form",
+      "points": 2,
+      "cost": ["FE", "FE"],
+      "typeBadge": ["FE"],
+      "ability": "Draw 1",
+      "description": "Username. Password. Submit. The holy trinity of authentication."
+    },
+    {
+      "name": "Button Component",
+      "points": 2,
+      "cost": ["FE", "FE"],
+      "typeBadge": ["FE"],
+      "ability": null,
+      "description": "It's a button. It clicks. Somehow this took three meetings to approve."
+    },
+    {
+      "name": "Modal Dialog",
+      "points": 2,
+      "cost": ["FE", "FE"],
+      "typeBadge": ["FE"],
+      "ability": "Immune",
+      "description": "A popup that asks \"Are you sure?\" Nobody ever reads it."
+    },
+    {
+      "name": "Form Validation",
+      "points": 2,
+      "cost": ["FE", "FE"],
+      "typeBadge": ["FE"],
+      "ability": null,
+      "description": "Red borders and angry messages. For the user's own good."
+    },
+    {
+      "name": "REST Endpoint",
+      "points": 2,
+      "cost": ["BE", "BE"],
+      "typeBadge": ["BE"],
+      "ability": "Draw 1",
+      "description": "GET, POST, PUT, DELETE. The four horsemen of CRUD."
+    },
+    {
+      "name": "API Handler",
+      "points": 2,
+      "cost": ["BE", "BE"],
+      "typeBadge": ["BE"],
+      "ability": null,
+      "description": "Receives request. Returns response. Occasionally returns error."
+    },
+    {
+      "name": "Auth Middleware",
+      "points": 2,
+      "cost": ["BE", "BE"],
+      "typeBadge": ["BE"],
+      "ability": "Immune",
+      "description": "Thou shall not pass. Unless thou hast a valid token."
+    },
+    {
+      "name": "Error Handler",
+      "points": 2,
+      "cost": ["BE", "BE"],
+      "typeBadge": ["BE"],
+      "ability": "Quality Assurance",
+      "description": "try { everything } catch { ¯\\_(ツ)_/¯ }"
+    },
+    {
+      "name": "Table Schema",
+      "points": 2,
+      "cost": ["DB", "DB"],
+      "typeBadge": ["DB"],
+      "ability": "Draw 1",
+      "description": "Twelve columns. Three of them named \"status.\" Don't ask."
+    },
+    {
+      "name": "Index Creation",
+      "points": 2,
+      "cost": ["DB", "DB"],
+      "typeBadge": ["DB"],
+      "ability": "Persistent",
+      "description": "The database equivalent of putting things in alphabetical order."
+    },
+    {
+      "name": "View Definition",
+      "points": 2,
+      "cost": ["DB", "DB"],
+      "typeBadge": ["DB"],
+      "ability": null,
+      "description": "A query wearing a table's clothing. Very convenient."
+    },
+    {
+      "name": "CI Pipeline",
+      "points": 2,
+      "cost": ["DO", "DO"],
+      "typeBadge": ["DO"],
+      "ability": "Draw 1",
+      "description": "Green checkmarks bring joy. Red X's bring fear."
+    },
+    {
+      "name": "Docker Config",
+      "points": 2,
+      "cost": ["DO", "DO"],
+      "typeBadge": ["DO"],
+      "ability": null,
+      "description": "\"But it works in my container!\" — The new classic."
+    },
+    {
+      "name": "Env Setup",
+      "points": 2,
+      "cost": ["DO", "DO"],
+      "typeBadge": ["DO"],
+      "ability": "Persistent",
+      "description": "DEV, STAGING, PROD. Three environments, three different mysteries."
+    },
+    {
+      "name": "Card Component",
+      "points": 2,
+      "cost": ["FE", "Any"],
+      "typeBadge": ["FE"],
+      "ability": null,
+      "description": "A rectangle with rounded corners. The building block of modern UI."
+    },
+    {
+      "name": "Data Fetcher",
+      "points": 2,
+      "cost": ["BE", "Any"],
+      "typeBadge": ["BE"],
+      "ability": null,
+      "description": "Goes out. Gets data. Comes back. Sometimes."
+    },
+    {
+      "name": "Stored Proc",
+      "points": 2,
+      "cost": ["DB", "Any"],
+      "typeBadge": ["DB"],
+      "ability": null,
+      "description": "Business logic hiding in the database. We don't talk about it."
+    },
+    {
+      "name": "Deploy Script",
+      "points": 2,
+      "cost": ["DO", "Any"],
+      "typeBadge": ["DO"],
+      "ability": "Team Effort",
+      "description": "chmod +x deploy.sh && ./deploy.sh && pray"
+    },
+    {
+      "name": "Unit Tests",
+      "points": 2,
+      "cost": ["Any", "Any"],
+      "typeBadge": [],
+      "ability": "Quality Assurance",
+      "description": "Testing one tiny function in complete isolation. Like a scientist."
+    },
+    {
+      "name": "Integration Test",
+      "points": 2,
+      "cost": ["Any", "Any"],
+      "typeBadge": [],
+      "ability": null,
+      "description": "Making sure all the pieces actually talk to each other. Revolutionary."
+    }
+  ],
+  "simple": [
+    {
+      "name": "Dashboard Widget",
+      "points": 3,
+      "cost": ["FE", "FE", "Any"],
+      "typeBadge": ["FE"],
+      "ability": null,
+      "description": "A small box showing a big number. Executives love it."
+    },
+    {
+      "name": "Navigation Menu",
+      "points": 3,
+      "cost": ["FE", "FE", "BE"],
+      "typeBadge": ["FE", "BE"],
+      "ability": null,
+      "description": "Home, About, Contact, and 47 dropdown items nobody uses."
+    },
+    {
+      "name": "User Profile UI",
+      "points": 3,
+      "cost": ["FE", "FE", "BE"],
+      "typeBadge": ["FE", "BE"],
+      "ability": "Draw 1",
+      "description": "Avatar, bio, and a \"change password\" button no one clicks."
+    },
+    {
+      "name": "Search Results",
+      "points": 3,
+      "cost": ["FE", "FE", "DB"],
+      "typeBadge": ["FE", "DB"],
+      "ability": "Momentum",
+      "description": "Type something. Get results. Magic, basically."
+    },
+    {
+      "name": "CRUD Service",
+      "points": 3,
+      "cost": ["BE", "BE", "DB"],
+      "typeBadge": ["BE", "DB"],
+      "ability": null,
+      "description": "Create. Read. Update. Delete. The four food groups of programming."
+    },
+    {
+      "name": "Auth Service",
+      "points": 3,
+      "cost": ["BE", "BE", "DO"],
+      "typeBadge": ["BE", "DO"],
+      "ability": "Draw 1, Immune",
+      "description": "The bouncer of your application. No JWT, no entry."
+    },
+    {
+      "name": "Cache Layer",
+      "points": 3,
+      "cost": ["BE", "BE", "DB"],
+      "typeBadge": ["BE", "DB"],
+      "ability": "Persistent",
+      "description": "Remember things so the database doesn't have to. Until it expires."
+    },
+    {
+      "name": "Query Builder",
+      "points": 3,
+      "cost": ["DB", "DB", "BE"],
+      "typeBadge": ["DB", "BE"],
+      "ability": null,
+      "description": "SQL but make it object-oriented. Purists hate this one trick."
+    },
+    {
+      "name": "Data Migration",
+      "points": 3,
+      "cost": ["DB", "DB", "DO"],
+      "typeBadge": ["DB", "DO"],
+      "ability": "Draw 1",
+      "description": "Moving data from A to B without losing anything. Theoretically."
+    },
+    {
+      "name": "Backup System",
+      "points": 3,
+      "cost": ["DO", "DO", "DB"],
+      "typeBadge": ["DO", "DB"],
+      "ability": "Immune",
+      "description": "Creating copies of data you hope you'll never need."
+    },
+    {
+      "name": "Monitoring Setup",
+      "points": 3,
+      "cost": ["DO", "DO", "BE"],
+      "typeBadge": ["DO", "BE"],
+      "ability": null,
+      "description": "Dashboards watching dashboards. Alerts about alerts."
+    },
+    {
+      "name": "Landing Page",
+      "points": 3,
+      "cost": ["FE", "FE", "FE"],
+      "typeBadge": ["FE"],
+      "ability": "Knowledge Transfer",
+      "description": "Hero image. Catchy tagline. Sign-up button. That's the formula."
+    },
+    {
+      "name": "Microservice",
+      "points": 3,
+      "cost": ["BE", "BE", "BE"],
+      "typeBadge": ["BE"],
+      "ability": null,
+      "description": "One tiny service with one tiny purpose. And one huge Docker image."
+    },
+    {
+      "name": "Data Warehouse",
+      "points": 3,
+      "cost": ["DB", "DB", "DB"],
+      "typeBadge": ["DB"],
+      "ability": "Persistent",
+      "description": "Where data goes to be analyzed, visualized, and mostly ignored."
+    },
+    {
+      "name": "K8s Cluster",
+      "points": 3,
+      "cost": ["DO", "DO", "DO"],
+      "typeBadge": ["DO"],
+      "ability": "Team Effort",
+      "description": "Container orchestration that requires its own orchestration team."
+    },
+    {
+      "name": "Feature Flag",
+      "points": 3,
+      "cost": ["FE", "BE", "Any"],
+      "typeBadge": ["FE", "BE"],
+      "ability": null,
+      "description": "if (featureEnabled) { newCode } else { oldCode }. Simple."
+    }
+  ],
+  "medium": [
+    {
+      "name": "User Portal",
+      "points": 5,
+      "cost": ["FE", "FE", "BE", "BE"],
+      "typeBadge": ["FE", "BE"],
+      "ability": "Draw 1",
+      "description": "A personalized space for users to see data they'll never check."
+    },
+    {
+      "name": "Admin Panel",
+      "points": 5,
+      "cost": ["FE", "FE", "BE", "BE"],
+      "typeBadge": ["FE", "BE"],
+      "ability": "Immune",
+      "description": "Where the magic happens. Also where things accidentally get deleted."
+    },
+    {
+      "name": "Report Generator",
+      "points": 5,
+      "cost": ["FE", "FE", "DB", "DB"],
+      "typeBadge": ["FE", "DB"],
+      "ability": "Draw 1",
+      "description": "PDF exports that take 45 seconds and crash on large datasets."
+    },
+    {
+      "name": "Analytics View",
+      "points": 5,
+      "cost": ["FE", "FE", "DB", "DB"],
+      "typeBadge": ["FE", "DB"],
+      "ability": "Knowledge Transfer",
+      "description": "Charts and graphs that tell leadership what they want to hear."
+    },
+    {
+      "name": "Data Pipeline",
+      "points": 5,
+      "cost": ["BE", "BE", "DB", "DB"],
+      "typeBadge": ["BE", "DB"],
+      "ability": "Persistent",
+      "description": "Data goes in dirty, comes out clean. Like a car wash for information."
+    },
+    {
+      "name": "Event Processor",
+      "points": 5,
+      "cost": ["BE", "BE", "DB", "DB"],
+      "typeBadge": ["BE", "DB"],
+      "ability": "Draw 1",
+      "description": "Listens for things happening. Reacts accordingly. Very dramatic."
+    },
+    {
+      "name": "CD Pipeline",
+      "points": 5,
+      "cost": ["BE", "BE", "DO", "DO"],
+      "typeBadge": ["BE", "DO"],
+      "ability": null,
+      "description": "Push code, grab coffee, hope nothing breaks. Automate the anxiety."
+    },
+    {
+      "name": "API Gateway",
+      "points": 5,
+      "cost": ["BE", "BE", "DO", "DO"],
+      "typeBadge": ["BE", "DO"],
+      "ability": "Draw 1, Immune",
+      "description": "One door for all requests. The traffic cop of microservices."
+    },
+    {
+      "name": "ETL Process",
+      "points": 5,
+      "cost": ["DB", "DB", "DO", "DO"],
+      "typeBadge": ["DB", "DO"],
+      "ability": "Quality Assurance",
+      "description": "Extract, Transform, Load. The data shuffle no one enjoys."
+    },
+    {
+      "name": "Backup Automation",
+      "points": 5,
+      "cost": ["DB", "DB", "DO", "DO"],
+      "typeBadge": ["DB", "DO"],
+      "ability": null,
+      "description": "Set it and forget it. Until the day you actually need it."
+    },
+    {
+      "name": "Real-time Dashboard",
+      "points": 5,
+      "cost": ["FE", "FE", "FE", "BE"],
+      "typeBadge": ["FE"],
+      "ability": "Momentum",
+      "description": "Numbers going up and down. Very important. Very mesmerizing."
+    },
+    {
+      "name": "Interactive Charts",
+      "points": 5,
+      "cost": ["FE", "FE", "FE", "DB"],
+      "typeBadge": ["FE"],
+      "ability": null,
+      "description": "Click, zoom, filter, export. Data visualization for power users."
+    },
+    {
+      "name": "Service Mesh",
+      "points": 5,
+      "cost": ["BE", "BE", "BE", "DO"],
+      "typeBadge": ["BE"],
+      "ability": null,
+      "description": "Microservices talking to microservices about microservices."
+    },
+    {
+      "name": "Query Optimizer",
+      "points": 5,
+      "cost": ["DB", "DB", "DB", "BE"],
+      "typeBadge": ["DB"],
+      "ability": "Persistent",
+      "description": "Making slow queries fast through ancient database wisdom."
+    },
+    {
+      "name": "Full Stack Form",
+      "points": 5,
+      "cost": ["FE", "BE", "DB", "DO"],
+      "typeBadge": ["FE", "BE", "DB", "DO"],
+      "ability": "Team Effort",
+      "description": "Frontend collects it. Backend validates it. Database stores it."
+    },
+    {
+      "name": "Notification System",
+      "points": 5,
+      "cost": ["FE", "BE", "DB", "Any"],
+      "typeBadge": ["FE", "BE", "DB"],
+      "ability": null,
+      "description": "Pings, dings, and red dots. Dopamine delivery as a service."
+    },
+    {
+      "name": "Search Engine",
+      "points": 5,
+      "cost": ["FE", "BE", "DB", "DB"],
+      "typeBadge": ["FE", "BE", "DB"],
+      "ability": "Draw 2",
+      "description": "Elasticsearch cluster that becomes everyone's favorite toy."
+    },
+    {
+      "name": "Deployment System",
+      "points": 5,
+      "cost": ["BE", "DB", "DO", "DO"],
+      "typeBadge": ["BE", "DB", "DO"],
+      "ability": null,
+      "description": "One-click deploy that took six months to build. Worth it?"
+    },
+    {
+      "name": "Content Manager",
+      "points": 5,
+      "cost": ["FE", "FE", "BE", "DB"],
+      "typeBadge": ["FE", "BE", "DB"],
+      "ability": null,
+      "description": "WYSIWYG editor for non-technical folks. What could go wrong?"
+    },
+    {
+      "name": "Log Aggregator",
+      "points": 5,
+      "cost": ["BE", "DB", "DB", "DO"],
+      "typeBadge": ["BE", "DB", "DO"],
+      "ability": "Quality Assurance",
+      "description": "All the logs in one place. Now you can search your failures efficiently."
+    }
+  ],
+  "complex": [
+    {
+      "name": "Enterprise Portal",
+      "points": 8,
+      "cost": ["FE", "FE", "FE", "BE", "BE"],
+      "typeBadge": ["FE", "BE"],
+      "ability": "Draw 2, Immune",
+      "description": "SSO integration, role-based access, and a help desk nobody uses."
+    },
+    {
+      "name": "Customer Dashboard",
+      "points": 8,
+      "cost": ["FE", "FE", "FE", "DB", "DB"],
+      "typeBadge": ["FE", "DB"],
+      "ability": "Draw 2",
+      "description": "Where customers see metrics about metrics about their usage metrics."
+    },
+    {
+      "name": "API Platform",
+      "points": 8,
+      "cost": ["FE", "FE", "BE", "BE", "BE"],
+      "typeBadge": ["FE", "BE"],
+      "ability": "Persistent",
+      "description": "Build an API for your API so developers can API while they API."
+    },
+    {
+      "name": "Data Lake",
+      "points": 8,
+      "cost": ["BE", "BE", "DB", "DB", "DB"],
+      "typeBadge": ["BE", "DB"],
+      "ability": "Draw 2",
+      "description": "Pour all your data into one place. Figure out what to do with it later."
+    },
+    {
+      "name": "ML Pipeline",
+      "points": 8,
+      "cost": ["BE", "BE", "DB", "DB", "DO"],
+      "typeBadge": ["BE", "DB", "DO"],
+      "ability": "Knowledge Transfer",
+      "description": "Feed data in, get predictions out. The middle part is \"machine learning.\""
+    },
+    {
+      "name": "Orchestration",
+      "points": 8,
+      "cost": ["BE", "BE", "DB", "DO", "DO"],
+      "typeBadge": ["BE", "DB", "DO"],
+      "ability": "Team Effort",
+      "description": "Kubernetes on Kubernetes. Containers all the way down."
+    },
+    {
+      "name": "E-commerce Cart",
+      "points": 8,
+      "cost": ["FE", "FE", "BE", "BE", "DB"],
+      "typeBadge": ["FE", "BE", "DB"],
+      "ability": "Draw 2, Momentum",
+      "description": "Add to cart. Update quantity. Abandon at checkout. The circle of life."
+    },
+    {
+      "name": "Auth Platform",
+      "points": 8,
+      "cost": ["FE", "BE", "BE", "DB", "DB"],
+      "typeBadge": ["FE", "BE", "DB"],
+      "ability": "Immune",
+      "description": "OAuth, SAML, MFA, JWT. Acronym soup that keeps hackers out."
+    },
+    {
+      "name": "Monitoring Suite",
+      "points": 8,
+      "cost": ["FE", "BE", "BE", "DO", "DO"],
+      "typeBadge": ["FE", "BE", "DO"],
+      "ability": "Quality Assurance",
+      "description": "Metrics, traces, and logs. The holy trinity of \"what went wrong?\""
+    },
+    {
+      "name": "Full Stack App",
+      "points": 8,
+      "cost": ["FE", "BE", "DB", "DO", "Any"],
+      "typeBadge": ["FE", "BE", "DB", "DO"],
+      "ability": null,
+      "description": "Frontend, backend, database, deployment. The whole enchilada."
+    }
+  ],
+  "epic": [
+    {
+      "name": "Platform Overhaul",
+      "points": 13,
+      "cost": ["FE", "FE", "BE", "BE", "DB", "DB"],
+      "typeBadge": ["FE", "BE", "DB"],
+      "ability": "Draw 4, Persistent",
+      "description": "The big rewrite. This time it will be different. This time it will work."
+    },
+    {
+      "name": "Cloud Migration",
+      "points": 13,
+      "cost": ["BE", "BE", "DB", "DB", "DO", "DO"],
+      "typeBadge": ["BE", "DB", "DO"],
+      "ability": "Draw 4, Immune",
+      "description": "Lift and shift. Also known as \"lift and pray.\""
+    },
+    {
+      "name": "Enterprise System",
+      "points": 13,
+      "cost": ["FE", "FE", "BE", "BE", "DB", "DO"],
+      "typeBadge": ["FE", "BE", "DB", "DO"],
+      "ability": "Draw 4",
+      "description": "CRM, ERP, and every other three-letter acronym your company needs."
+    },
+    {
+      "name": "Digital Transform",
+      "points": 13,
+      "cost": ["FE", "FE", "BE", "DB", "DB", "DO", "DO"],
+      "typeBadge": ["FE", "BE", "DB", "DO"],
+      "ability": "Draw 4, Quality Assurance",
+      "description": "The project that changes everything. Literally everything. Budget included."
+    }
+  ]
+}

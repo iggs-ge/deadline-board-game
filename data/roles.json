@@ -1,0 +1,105 @@
+{
+  "specialists": [
+    {
+      "title": "Front-End Developer",
+      "type": "Specialist",
+      "quote": "CSS is my love language.",
+      "abilities": [
+        "• Refill: 1 FE token + 1 any token",
+        "• Code Review: Can review FE features (costs 2 FE tokens)",
+        "• Bonus: Complete a FE feature → Draw 1 token (set aside)"
+      ],
+      "stats": { "attack": 4, "defense": 2, "utility": 2 }
+    },
+    {
+      "title": "Back-End Developer",
+      "type": "Specialist",
+      "quote": "It's always DNS.",
+      "abilities": [
+        "• Refill: 1 BE token + 1 any token",
+        "• Code Review: Can review BE features (costs 2 BE tokens)",
+        "• Bonus: Complete a BE feature → Draw 1 token (set aside)"
+      ],
+      "stats": { "attack": 4, "defense": 2, "utility": 2 }
+    },
+    {
+      "title": "Database Engineer",
+      "type": "Specialist",
+      "quote": "SELECT * FROM solutions;",
+      "abilities": [
+        "• Refill: 1 DB token + 1 any token",
+        "• Code Review: Can review DB features (costs 2 DB tokens)",
+        "• Bonus: Complete a DB feature → Draw 1 token (set aside)"
+      ],
+      "stats": { "attack": 4, "defense": 2, "utility": 2 }
+    },
+    {
+      "title": "DevOps Engineer",
+      "type": "Specialist",
+      "quote": "It works on my machine.",
+      "abilities": [
+        "• Refill: 1 DO token + 1 any token",
+        "• Code Review: Can review DO features (costs 2 DO tokens)",
+        "• Bonus: Complete a DO feature → Draw 1 token (set aside)"
+      ],
+      "stats": { "attack": 4, "defense": 2, "utility": 2 }
+    }
+  ],
+  "generalists": [
+    {
+      "title": "Team Lead",
+      "type": "Generalist",
+      "quote": "Let me unblock that for you.",
+      "abilities": [
+        "• Refill: 2 any tokens",
+        "• Authority: Once per turn, if you have fewer tokens than an opponent, that opponent must give you 1 token of their choice",
+        "• Code Review: Cannot perform or receive Code Review"
+      ],
+      "stats": { "attack": 1, "defense": 2, "utility": 5 }
+    },
+    {
+      "title": "QA Engineer",
+      "type": "Generalist",
+      "quote": "I found 47 bugs. You're welcome.",
+      "abilities": [
+        "• Refill: 2 any tokens",
+        "• Bonus: Complete any feature → Draw 1 token (set aside)",
+        "• Code Review: Cannot perform or receive Code Review"
+      ],
+      "stats": { "attack": 0, "defense": 3, "utility": 5 }
+    },
+    {
+      "title": "Product Owner",
+      "type": "Generalist", 
+      "quote": "But what does the customer actually want?",
+      "abilities": [
+        "• Refill: 2 any tokens",
+        "• Backlog Control: During Draw Features, look at top 2 cards, keep 1, put other on bottom",
+        "• Code Review: Cannot perform or receive Code Review"
+      ],
+      "stats": { "attack": 0, "defense": 1, "utility": 5 }
+    },
+    {
+      "title": "Junior Developer",
+      "type": "Generalist",
+      "quote": "Is this the right way to do it?",
+      "abilities": [
+        "• Refill: 2 any tokens",
+        "• Quick Learner: Every Feature you complete earns +1 bonus Velocity token (your choice, goes to Set Aside)",
+        "⚠ Vulnerability: CAN receive Code Review from any Specialist type"
+      ],
+      "stats": { "attack": 0, "defense": 0, "utility": 5 }
+    },
+    {
+      "title": "Agile Coach",
+      "type": "Generalist",
+      "quote": "Let's take that offline.",
+      "abilities": [
+        "• Refill: 2 any tokens",
+        "• Remove Blockers: Once per turn, clear 1 Tech Debt for free",
+        "• Code Review: Cannot perform or receive Code Review"
+      ],
+      "stats": { "attack": 0, "defense": 5, "utility": 5 }
+    }
+  ]
+}
