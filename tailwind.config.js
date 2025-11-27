@@ -3,7 +3,9 @@ export default {
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
-    "./**/*.{js,ts,jsx,tsx}",
+    "./components/**/*.{js,ts,jsx,tsx}",
+    "./App.tsx",
+    "./constants.ts"
   ],
   theme: {
     extend: {
@@ -13,6 +15,7 @@ export default {
         'sans': ['Inter', 'system-ui', 'sans-serif'],
       },
       colors: {
+        'border': '#27272A',
         'bg': '#0A0A0B',
         'bg-surface': '#0F0F11', 
         'bg-card': '#1A1A1C',
