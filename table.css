@@ -1,0 +1,33 @@
+.tablegame .counts,.tablegame .roster,.tablegame .order{display:grid;gap:10px;margin:16px 0}
+.tablegame .counts{grid-template-columns:repeat(7,minmax(0,1fr));max-width:660px}
+.tablegame .counts button{padding:12px 3px;font-size:20px}
+.tablegame .roster{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tablegame .roster button{display:block;padding:16px;text-align:left;align-content:start}
+.tablegame button[aria-pressed=true]{border-color:#65edbd}
+.tablegame .roster span,.tablegame details p{display:block;margin-top:8px;font-size:14px;color:#c2ccd5;font-weight:400}
+.tablegame .order{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.tablegame .order .team{display:flex;flex-wrap:wrap;padding:10px;gap:6px}
+.tablegame .team span{font-size:13px}
+.tablegame .ticket{padding:14px;gap:12px}
+.tablegame .ticket button{padding:9px 5px;font-size:13px}
+.tablegame .ticket h3{font-size:21px}
+.tablegame .slots span{font-size:12px;width:30px;height:30px}
+.tablegame .track b:nth-child(6){margin-right:10px}
+.tablegame .controls{flex-wrap:wrap}
+.tablegame .legend{flex-wrap:wrap}
+.tablegame .legend span{overflow-wrap:anywhere}
+.tablegame details{cursor:pointer;margin-top:20px;padding:18px;border-radius:12px;border:1px solid var(--line)}
+.tablegame .p2{color:#94baff}.tablegame .p3{color:#ddacff}.tablegame .p4{color:#ff9292}.tablegame .p5{color:#fff493}.tablegame .p6{color:#6ee7ff}.tablegame .p7{color:#ffaae4}
+.tablegame .slots .p2{background:#94baff}.tablegame .slots .p3{background:#ddacff}.tablegame .slots .p4{background:#ff9292}.tablegame .slots .p5{background:#fff493}.tablegame .slots .p6{background:#6ee7ff}.tablegame .slots .p7{background:#ffaae4}
+@media(min-width:960px){.sprint.tablegame .columns4{grid-template-columns:repeat(4,minmax(0,1fr))}.sprint.tablegame .columns5{grid-template-columns:repeat(5,minmax(0,1fr))}.sprint.tablegame .columns5 h3{font-size:18px;overflow-wrap:anywhere}}
+@media(max-width:760px){.tablegame .roster{grid-template-columns:1fr}.tablegame .order{grid-template-columns:1fr 1fr}.tablegame .counts{gap:4px}.tablegame .controls button{font-size:12px}.tablegame .order .team{display:block}.tablegame .team span{display:block}.tablegame header a{font-size:12px}.tablegame .arena{padding:10px}.tablegame .intro h1{font-size:26px}.tablegame .ticket .slots{margin-top:0}.tablegame .brand{font-size:16px}}
+.landing .tech6{--ink:#a0d8ff}.landing .tech7{--ink:#efe998}.landing .tech8{--ink:#fc997e}
+.landing .ld-players{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.landing .ld-players button{border:1px solid #455669;padding:10px 16px;border-radius:10px}
+.landing .ld-players button[aria-pressed=true]{color:var(--green);border-color:currentColor}
+.landing .ld-timeline{grid-template-columns:repeat(9,1fr)}
+@media(max-width:820px){.landing .ld-timeline{grid-template-columns:repeat(3,1fr)}}
+
+@media(min-width:1050px){.tablegame .order{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tablegame .live-status{padding:10px;background:#121e2c;border-radius:10px;color:#fff;font-size:14px;margin-bottom:10px}.tablegame .live-status button{padding:6px 12px;flex-shrink:0}
+@media(max-width:760px){.tablegame .live-status{position:sticky;top:0;z-index:5;border:1px solid #56718b}}

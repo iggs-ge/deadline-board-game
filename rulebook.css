@@ -1,0 +1,14 @@
+.book { max-width: 50rem; margin: auto; padding: 0 1.25rem 60vh; font: 1.1rem/1.7 Inter, sans-serif; color: #dedee6; }
+.book header { display:flex; gap:1rem; position:sticky; top:0; padding:1rem 0; background:#0a0a0b; border-bottom:1px solid #343439; font-size:1rem; }
+.book a { color:#62dfb8; }
+.book a:first-child { margin-right:auto; }
+.book h1,.book h2,.book h3 { font-weight:700; line-height:1.25; margin:1.5em 0 .6em; color:white; }
+.book h1 { font-size:2rem; }
+.book h2 { font-size:1.5rem; color:#62dfb8; }
+.book p,.book ul,.book ol { margin:1em 0; }
+.book ul,.book ol { padding-left:1.5em; list-style:revert; }
+.book hr { margin:2rem 0; border-color:#343439; }
+.book .scroll-table { overflow:auto; }
+.book table { width:100%; font-size:1rem; border-collapse:collapse; }
+.book th,.book td { text-align:left; padding:.65rem; border:1px solid #414147; }
+.book th { background:#232327; }

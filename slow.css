@@ -1,0 +1,24 @@
+.slow{background:#0c121b;color:#eef3fa;min-height:100vh;font:clamp(15px,1.55vw,24px)/1.4 Inter,system-ui,sans-serif;display:grid;place-items:center;padding:3vh 4vw;text-align:center}
+.slowwrap{width:min(1050px,92vw)}
+.slowtop,.slowplayers,.slowbuttons,.slowgrid,.holes{display:flex;justify-content:space-between;align-items:center;gap:1em}
+.slowtop,.slowsteps{font:600 .63em/1.6 monospace;letter-spacing:.08em;color:#b8c6d8}
+.slowplayers{justify-content:center;gap:3em;margin:3vh auto;font-weight:700}
+.slowplayers span:first-child{color:#62ebaf}.slowplayers span:last-child{color:#ffb158}
+.slow h1{font:700 clamp(28px,4vw,58px)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.035em}
+.slow p{color:#c4d0e0;margin:.45em auto 1.15em}
+.slowgrid section{flex:1;min-width:0;padding:clamp(12px,3vh,32px) 0;background:#161f2c;border:2px solid #303d50;border-radius:22px}
+.slowgrid .spot{border-color:#c1d2ea;box-shadow:0 0 26px #6b98cf22}
+.slow h2{font-weight:700;font-size:1.2em}
+.holes{justify-content:center;margin:3vh 0}
+.hole,.chip{display:grid;place-items:center;border-radius:50%;width:clamp(50px,min(11vw,15vh),130px);aspect-ratio:1}
+.hole{outline:3px dashed #62738b;outline-offset:-2px;background:#0b121d}
+.chip{font-weight:800;box-shadow:inset 0 -7px #0002,0 5px 12px #0005;color:#101a23;position:relative}
+.who0{background:#62ebaf}.who1{background:#ffb158}
+.entering{animation:placeChip 1.6s ease-in-out both}
+@keyframes placeChip{0%{transform:translateY(-75%) scale(.78);opacity:0}30%{opacity:1}78%{transform:translateY(0) scale(1.05);box-shadow:0 0 0 12px #fff3}100%{transform:none}}
+.count{color:#c2ccda;font-size:.85em}
+.slowbuttons{margin:3vh 0 1em}
+.slowbuttons button{padding:.65em 1em;background:#223044;border-radius:10px;font-size:.85em;font-weight:600}
+.slowbuttons button:last-child{background:#eef3fa;color:#142031;min-width:24%}
+.slowbuttons button:disabled{opacity:.35}
+@media(max-width:600px){.slowgrid,.holes,.slowbuttons{gap:8px}.slow h2{font-size:1em}.slowbuttons button{padding:.8em}.slowplayers{gap:1.5em}}

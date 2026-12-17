@@ -1,0 +1,20 @@
+.launch-meter{padding:17px 20px;border:1px solid #43546c;background:#111c29;border-radius:14px;min-width:0;color:#d3dfef;margin:12px 0}
+.launch-title,.launch-title span,.launch-bars span,.launch-pick{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.launch-title span{font-weight:700}.launch-title b{color:#ffcb83;font-size:.92em}
+.launch-meter.achieved{border-color:#55c993}.achieved .launch-title b{color:#63ecbd}
+.launch-meter.failed{border-color:#f78589}.failed .launch-title b{color:#ff9292}
+.launch-bars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:12px 0;font:13px/1.4 'JetBrains Mono',monospace}
+.launch-bars>div{min-width:0}
+.launch-bars progress{appearance:none;height:7px;border:0;display:block;background:#354152;width:100%;border-radius:6px;overflow:hidden;margin-top:4px}
+.launch-bars progress::-webkit-progress-bar{background:#354152}.launch-bars progress::-webkit-progress-value{background:var(--bar,#66ebbd)}
+.launch-bars>div:nth-child(2){--bar:#96bcff}.launch-bars>div:nth-child(3){--bar:#c6a2ff}.launch-bars>div:nth-child(4){--bar:#ffbc68}
+.launch-bank{font-size:14px}.launch-meter small{font-size:12px;color:#afc4dc}
+.launch-demo{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center;margin:22px 0}
+.launch-demo .launch-bars{grid-template-columns:1fr 1fr}
+.launch-pick{justify-content:start}.launch-pick button{border:1px solid #35485d;padding:8px 12px;border-radius:9px;font-size:14px}
+.landing .launch-rules{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+.landing .launch-rules p{padding:12px 0;border-top:1px solid #33404e}
+.sprint .launch-preview{color:#a8eed6;line-height:1.45;font-size:12px}
+@media(max-width:800px){.launch-demo,.landing .launch-rules{grid-template-columns:1fr;gap:5px}.launch-bars{grid-template-columns:1fr 1fr}.launch-meter{padding:14px}.launch-title{font-size:15px}.launch-pick button{padding:8px;font-size:13px}}
+
+.landing .launch-targets{grid-template-columns:repeat(7,1fr)}.landing .launch-targets div:nth-child(3n){background:#172533;color:white}.landing .launch-targets b{color:var(--green)}@media(max-width:800px){.landing .launch-targets{grid-template-columns:repeat(3,1fr)}}@media(min-width:841px) and (max-width:960px){.ld-nav nav{gap:9px;font-size:12px}}

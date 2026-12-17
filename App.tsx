@@ -80,9 +80,9 @@ const Navbar: React.FC = () => {
     scrollToId(href);
   };
 
-  const handlePreOrder = () => {
+  const openRulebook = () => {
     setIsOpen(false);
-    scrollToId('cta');
+    window.location.assign('?rulebook');
   };
 
   return (
@@ -98,7 +98,7 @@ const Navbar: React.FC = () => {
           </a>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden xl:flex items-center gap-8">
             {NAV_LINKS.map(link => (
               <a 
                 key={link.label} 
@@ -109,11 +109,11 @@ const Navbar: React.FC = () => {
                 {link.label}
               </a>
             ))}
-            <Button size="sm" variant="primary" onClick={handlePreOrder}>Pre-Order Now</Button>
+            <Button size="sm" variant="primary" onClick={openRulebook}>Rulebook</Button>
           </div>
 
           {/* Mobile Toggle */}
-          <button className="md:hidden text-text-primary" onClick={() => setIsOpen(!isOpen)}>
+          <button aria-label="Toggle navigation" aria-expanded={isOpen} className="xl:hidden text-text-primary" onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? <X /> : <Menu />}
           </button>
         </div>
@@ -121,7 +121,7 @@ const Navbar: React.FC = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden bg-bg-card border-b border-white/10 p-4 absolute top-full left-0 right-0 shadow-2xl">
+        <div className="xl:hidden bg-bg-card border-b border-white/10 p-4 absolute top-full left-0 right-0 shadow-2xl">
           <div className="flex flex-col gap-4">
             {NAV_LINKS.map(link => (
               <a 
@@ -133,7 +133,7 @@ const Navbar: React.FC = () => {
                 {link.label}
               </a>
             ))}
-            <Button className="w-full" onClick={handlePreOrder}>Pre-Order Now</Button>
+            <Button className="w-full" onClick={openRulebook}>Rulebook</Button>
           </div>
         </div>
       )}
@@ -169,10 +169,10 @@ const HeroSection: React.FC = () => {
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
-          <Button size="lg" className="w-full sm:w-auto group" onClick={() => scrollToId('cta')}>
-            Back on Kickstarter <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+          <Button size="lg" className="w-full sm:w-auto group" onClick={() => scrollToId('all-cards')}>
+            Explore Cards <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <Button variant="outline" size="lg" className="w-full sm:w-auto" onClick={() => scrollToId('how-to-play')}>
+          <Button variant="outline" size="lg" className="w-full sm:w-auto" onClick={() => window.location.assign('?rulebook')}>
             View Rulebook
           </Button>
         </div>
@@ -419,7 +419,7 @@ const DeepDiveSection: React.FC = () => {
         {tabs.map((tab) => (
           <button
             key={tab.id}
-            onClick={() => setActiveTab(tab.id as any)}
+            aria-pressed={activeTab === tab.id} onClick={() => setActiveTab(tab.id as any)}
             className={`flex items-center gap-2 px-6 py-3 rounded-lg font-mono text-sm transition-all ${
               activeTab === tab.id 
                 ? 'bg-bg-surface border border-white/20 text-white shadow-lg' 
@@ -1152,7 +1152,7 @@ const AllCardsSection: React.FC = () => {
         {cardTabs.map((tab) => (
           <button
             key={tab.id}
-            onClick={() => setActiveCardTab(tab.id as any)}
+            aria-pressed={activeCardTab === tab.id} onClick={() => setActiveCardTab(tab.id as any)}
             className={`flex items-center gap-2 px-6 py-3 rounded-lg font-mono text-sm transition-all ${
               activeCardTab === tab.id 
                 ? 'bg-bg-surface border border-white/20 text-white shadow-lg' 
@@ -1175,7 +1175,7 @@ const AllCardsSection: React.FC = () => {
               {featureCategories.map((cat) => (
                 <button
                   key={cat.id}
-                  onClick={() => setActiveFeatureCategory(cat.id as any)}
+                  aria-pressed={activeFeatureCategory === cat.id} onClick={() => setActiveFeatureCategory(cat.id as any)}
                   className={`px-4 py-2 rounded-lg text-sm transition-all ${
                     activeFeatureCategory === cat.id 
                       ? 'bg-accent-fe text-bg font-bold' 
@@ -1203,7 +1203,7 @@ const AllCardsSection: React.FC = () => {
               {eventCategories.map((cat) => (
                 <button
                   key={cat.id}
-                  onClick={() => setActiveEventCategory(cat.id as any)}
+                  aria-pressed={activeEventCategory === cat.id} onClick={() => setActiveEventCategory(cat.id as any)}
                   className={`px-4 py-2 rounded-lg text-sm transition-all ${
                     activeEventCategory === cat.id 
                       ? 'bg-accent-be text-bg font-bold' 
@@ -1299,7 +1299,7 @@ const RulesSection: React.FC = () => {
         {ruleTabs.map((tab) => (
           <button
             key={tab.id}
-            onClick={() => setActiveRuleTab(tab.id as any)}
+            aria-pressed={activeRuleTab === tab.id} onClick={() => setActiveRuleTab(tab.id as any)}
             className={`flex items-center gap-2 px-6 py-3 rounded-lg font-mono text-sm transition-all ${
               activeRuleTab === tab.id 
                 ? 'bg-bg-surface border border-white/20 text-white shadow-lg' 
@@ -1597,10 +1597,6 @@ const SocialProofSection: React.FC = () => {
 };
 
 const CreatorSection: React.FC = () => {
-  const handleSocialClick = (e: React.MouseEvent) => {
-    e.preventDefault();
-    console.log("Navigating to social profile...");
-  };
 
   return (
     <Section className="border-t border-white/5">
@@ -1620,9 +1616,6 @@ const CreatorSection: React.FC = () => {
             "{CREATOR_INFO.bio}"
           </p>
           <div className="flex gap-4">
-            <a href="#" onClick={handleSocialClick} className="text-text-subtle hover:text-white transition-colors"><Twitter className="w-5 h-5"/></a>
-            <a href="#" onClick={handleSocialClick} className="text-text-subtle hover:text-white transition-colors"><Linkedin className="w-5 h-5"/></a>
-            <a href="#" onClick={handleSocialClick} className="text-text-subtle hover:text-white transition-colors"><Github className="w-5 h-5"/></a>
           </div>
         </div>
       </div>
@@ -1636,7 +1629,7 @@ const FAQSection: React.FC = () => {
       <div className="grid md:grid-cols-12 gap-12">
         <div className="md:col-span-4">
            <h2 className="text-3xl font-heading font-bold mb-4">Questions?</h2>
-           <p className="text-text-secondary mb-6">Can't find the answer? <a href="#" onClick={(e) => e.preventDefault()} className="text-accent-fe hover:underline">Check the wiki.</a></p>
+           <p className="text-text-secondary mb-6">Can't find the answer? <a href="?rulebook" className="text-accent-fe hover:underline">Read the rulebook.</a></p>
         </div>
         <div className="md:col-span-8 space-y-4">
           {FAQS.map((faq, i) => (
@@ -1653,7 +1646,7 @@ const FaqItem: React.FC<{question: string, answer: string}> = ({question, answer
   
   return (
     <div className="border border-white/10 rounded-lg bg-bg-card overflow-hidden">
-      <button 
+      <button aria-expanded={isOpen}
         className="w-full flex items-center justify-between p-6 text-left hover:bg-white/5 transition-colors"
         onClick={() => setIsOpen(!isOpen)}
       >
@@ -1669,119 +1662,20 @@ const FaqItem: React.FC<{question: string, answer: string}> = ({question, answer
   );
 };
 
-const CTASection: React.FC = () => {
-  return (
-    <section id="cta" className="py-24 px-4 bg-gradient-to-b from-bg to-bg-card relative overflow-hidden border-t border-white/10">
-      <div className="absolute inset-0 opacity-5" style={{backgroundImage: 'radial-gradient(circle at 1px 1px, white 1px, transparent 0)', backgroundSize: '20px 20px'}}></div>
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[300px] bg-accent-fe/5 blur-[100px] rounded-full pointer-events-none" />
-
-      
-      <div className="max-w-4xl mx-auto text-center relative z-10">
-        <h2 className="text-4xl md:text-6xl font-heading font-bold text-white mb-6">
-          Ready to Ship?
-        </h2>
-        <p className="text-xl text-text-secondary mb-10 max-w-2xl mx-auto">
-          Join the sprint. Back DEADLINE today and get the exclusive "Legacy Code" expansion pack for free.
-        </p>
-        
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Button size="lg" className="w-full sm:w-auto h-14 text-lg px-10 shadow-[0_0_40px_-10px_rgba(16,185,129,0.5)] hover:shadow-[0_0_50px_-10px_rgba(16,185,129,0.7)]" onClick={() => window.open('https://kickstarter.com', '_blank')}>
-            Pre-Order Now - $45
-          </Button>
-          <Button variant="outline" size="lg" className="w-full sm:w-auto h-14">
-            Join Waitlist
-          </Button>
-        </div>
-        <p className="mt-6 text-xs text-text-subtle font-mono">
-          Ships Worldwide • 100% Satisfaction Guarantee • No Merge Conflicts
-        </p>
-      </div>
-    </section>
-  );
-};
-
-const Footer: React.FC = () => {
-  const { scrollToId } = useSmoothScroll();
-
-  const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, action: string) => {
-    e.preventDefault();
-    if (action.startsWith('#')) {
-      scrollToId(action);
-    } else {
-      let url = '';
-      switch(action) {
-        case 'twitter': url = 'https://twitter.com'; break;
-        case 'website': url = 'https://deadlinegame.com'; break;
-        case 'kickstarter': url = 'https://kickstarter.com'; break;
-        case 'discord': url = 'https://discord.com'; break;
-        case 'bgg': url = 'https://boardgamegeek.com'; break;
-        case 'github': url = 'https://github.com'; break;
-        default: console.log(`Navigating to ${action}`); return;
-      }
-      window.open(url, '_blank');
-    }
-  };
-
-  return (
-    <footer className="bg-bg border-t border-white/10 pt-16 pb-8">
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <div className="grid md:grid-cols-4 gap-12 mb-12">
-          <div className="col-span-2">
-            <a href="#" onClick={(e) => handleLinkClick(e, '#')} className="text-2xl font-heading font-bold tracking-tighter text-white mb-4 block">
-              S.D. DEADLINE<span className="text-accent-fe">_</span>
-            </a>
-            <p className="text-text-secondary max-w-xs mb-6">
-              The board game that turns your 9-5 trauma into tabletop triumph. Designed by devs, for everyone.
-            </p>
-            <div className="flex gap-4">
-               <a href="#" onClick={(e) => handleLinkClick(e, 'twitter')} className="w-10 h-10 rounded-full bg-bg-surface flex items-center justify-center text-text-secondary hover:text-white hover:bg-accent-be transition-all">
-                  <Twitter className="w-5 h-5" />
-               </a>
-               <a href="#" onClick={(e) => handleLinkClick(e, 'kickstarter')} className="w-10 h-10 rounded-full bg-bg-surface flex items-center justify-center text-text-secondary hover:text-white hover:bg-accent-db transition-all">
-                  <ExternalLink className="w-5 h-5" />
-               </a>
-            </div>
-          </div>
-          
-          <div>
-            <h4 className="font-bold text-white mb-4">Product</h4>
-            <ul className="space-y-2 text-text-secondary">
-              <li><a href="#game" onClick={(e) => handleLinkClick(e, '#game')} className="hover:text-accent-fe transition-colors">The Game</a></li>
-              <li><a href="#" onClick={(e) => handleLinkClick(e, 'pdf')} className="hover:text-accent-fe transition-colors">Rulebook (PDF)</a></li>
-              <li><a href="#" onClick={(e) => handleLinkClick(e, 'press')} className="hover:text-accent-fe transition-colors">Press Kit</a></li>
-              <li><a href="#" onClick={(e) => handleLinkClick(e, 'changelog')} className="hover:text-accent-fe transition-colors">Changelog</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-bold text-white mb-4">Community</h4>
-            <ul className="space-y-2 text-text-secondary">
-              <li><a href="#" onClick={(e) => handleLinkClick(e, 'discord')} className="hover:text-accent-fe transition-colors">Discord</a></li>
-              <li><a href="#" onClick={(e) => handleLinkClick(e, 'kickstarter')} className="hover:text-accent-fe transition-colors">Kickstarter</a></li>
-              <li><a href="#" onClick={(e) => handleLinkClick(e, 'bgg')} className="hover:text-accent-fe transition-colors">BoardGameGeek</a></li>
-              <li><a href="#" onClick={(e) => handleLinkClick(e, 'contact')} className="hover:text-accent-fe transition-colors">Contact Us</a></li>
-            </ul>
-          </div>
-        </div>
-        
-        <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-text-subtle font-mono">
-          <div className="flex items-center gap-1 mb-4 md:mb-0">
-            <Copyright className="w-3 h-3" /> 2023 Deadline Games LLC. All rights reserved.
-          </div>
-          <div className="flex gap-6">
-            <a href="#" onClick={(e) => handleLinkClick(e, 'privacy')} className="hover:text-text-primary">Privacy Policy</a>
-            <a href="#" onClick={(e) => handleLinkClick(e, 'terms')} className="hover:text-text-primary">Terms of Service</a>
-          </div>
-        </div>
-      </div>
-    </footer>
-  );
-};
+const Footer: React.FC = () => (
+  <footer className="bg-bg-card text-center py-16 px-4 border-t border-white/10">
+    <a className="text-accent-fe text-2xl font-heading font-bold hover:underline" href="?rulebook">Read the full rulebook →</a>
+    <div className="flex flex-wrap justify-center gap-6 text-text-secondary mt-8">
+      {NAV_LINKS.map(link => <a key={link.href} className="hover:text-white" href={link.href}>{link.label}</a>)}
+    </div>
+  </footer>
+);
 
 export default function App() {
   return (
     <div className="min-h-screen bg-bg text-text-primary selection:bg-accent-fe selection:text-bg font-sans">
       <Navbar />
+      <a href="./" className="fixed bottom-4 right-4 z-50 rounded-xl bg-accent-fe px-4 py-3 text-black">Two Releases →</a>
       <HeroSection />
       <ProblemSection />
       <GameMechanicsSection />
@@ -1793,7 +1687,6 @@ export default function App() {
       <SocialProofSection />
       <CreatorSection />
       <FAQSection />
-      <CTASection />
       <Footer />
     </div>
   );

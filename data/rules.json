@@ -4,7 +4,7 @@
     "players": "2-6 Players",
     "age": "Ages 14+", 
     "duration": "60-90 Minutes",
-    "objective": "Ship features, score Story Points, and prove your team is the best in the company. First to reach 40 Story Points wins!"
+    "objective": "Ship features, score Story Points, and prove your team is the best in the company. Finish the Iteration when anyone reaches 40 Story Points, or end after Iteration 8. Highest final score wins."
   },
   "setupRules": [
     "Place all 160 Velocity Tokens in the IT Chapter (central area) in separate piles by type (Resource side up)",
@@ -56,7 +56,7 @@
   "winConditions": {
     "pointsVictory": "First player to reach 40+ Story Points triggers final scoring after current iteration",
     "timeLimit": "If no one reaches 40 points by end of Iteration 8, proceed to final scoring",
-    "finalScoring": "Base score + Full Product bonus + Achievement bonuses. Highest total wins"
+    "finalScoring": "Score on the track (including the Full Product bonus) + Achievement bonuses. Highest total wins"
   },
   "achievements": [
     {

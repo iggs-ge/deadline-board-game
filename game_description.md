@@ -9,7 +9,7 @@
 
 You've just been hired as the lead of a software development team, and the pressure is on. Your mission? Ship features, score Story Points, and prove your team is the best in the company. But watch out—your rivals are gunning for the same recognition, and they're not above pointing out the flaws in your code.
 
-S.D. DEADLINE is a strategic board game that captures the excitement, chaos, and occasional frustration of working in software development. You'll manage resources called Velocity, complete Features under tight deadlines, dodge (or dish out) Code Reviews, and navigate the ever-changing landscape of team roles. The first team to reach 40 Story Points—or whoever has the most points when time runs out—wins the game.
+S.D. DEADLINE is a strategic board game that captures the excitement, chaos, and occasional frustration of working in software development. You'll manage resources called Velocity, complete Features under tight deadlines, dodge (or dish out) Code Reviews, and navigate the ever-changing landscape of team roles. Finish the current Iteration when anyone reaches 40 Story Points, or finish Iteration 8 if nobody does. The highest final score wins.
 
 Whether you're a seasoned developer who'll appreciate the inside jokes, or someone who's never written a line of code in your life, DEADLINE offers a satisfying blend of resource management, tactical decisions, and just enough chaos to keep things interesting.
 
