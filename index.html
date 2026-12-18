@@ -5,11 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Deadline · A card game for 2–8 players</title>
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
+    <meta name="description" content="Play Deadline with 2 to 8 people on one screen or print the tabletop game. Work together on a software launch and compete over nine sprints.">
+    <meta name="theme-color" content="#0a1017">
+    <link rel="icon" href="./mark.svg">
     <style>
       html {
         scroll-behavior: smooth;
@@ -39,10 +37,37 @@
         backdrop-filter: blur(12px);
         border-bottom: 1px solid rgba(255, 255, 255, 0.05);
       }
+      .game-recovery {
+        max-width: 36rem;
+        margin: 12vh auto;
+        padding: 1.5rem;
+        color: #e8eef3;
+        line-height: 1.5;
+      }
+      .game-recovery h1 { font: 700 1.8rem/1.25 Arial, sans-serif; }
+      .game-recovery a, .game-recovery button {
+        display: inline-block;
+        color: #80eec7;
+        background: none;
+        padding: .6rem .8rem .6rem 0;
+        text-decoration: underline;
+        cursor: pointer;
+        border: 0;
+        font-size: 1rem;
+      }
     </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="game-recovery">
+        <h1>Deadline</h1>
+        <p>To play in the browser, enable JavaScript and open the hosted game. If this screen stays open, check the connection and reload the page.</p>
+        <p>Reverse Deadline print files</p>
+        <a href="./Deadline-table-guide.pdf">Table guide</a>
+        <a href="./Deadline-rules.pdf">Full rules</a>
+        <a href="./Deadline-play-kit.pdf">Print kit</a>
+      </main>
+    </div>
   <script type="module" src="/index.tsx"></script>
 </body>
 </html>

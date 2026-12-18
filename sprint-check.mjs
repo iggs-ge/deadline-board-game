@@ -1,6 +1,6 @@
 import {createServer} from 'vite';
 import assert from 'node:assert/strict';
-const server=await createServer({server:{middlewareMode:true,hmr:false,watch:null},appType:'custom'});
+const server=await createServer({optimizeDeps:{noDiscovery:true,include:[]},server:{middlewareMode:true,hmr:false,watch:null},appType:'custom'});
 try{
 const E=await server.ssrLoadModule('/sprintEngine.ts')
 const {begin,move,finished,round,actor,role,slot,remaining,points,lastTurn,size,roles}=E;

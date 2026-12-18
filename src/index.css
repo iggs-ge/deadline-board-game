@@ -53,3 +53,38 @@
 .rotate-y-180 {
   transform: rotateY(180deg);
 }
+
+/* Give short text controls a comfortable target on a shared or touch screen. */
+@media screen {
+  .landing .ld-nav nav a,
+  .tablegame header a,
+  .lab header a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
+  .landing :is(button, a.ld-link, summary),
+  .tablegame summary,
+  .lab summary {
+    min-height: 32px;
+  }
+  :is(.landing, .lab) :is(a,button,summary,input,select):focus-visible {
+    outline: 3px solid #ffcf71;
+    outline-offset: 3px;
+  }
+}
+
+.skip-rules{display:none}
+@media screen {
+ .landing .skip-rules:focus{display:block;position:fixed;top:12px;left:12px;padding:12px 16px;background:#142334;color:#fff;border-radius:8px;z-index:1000}
+ .landing .skip-rules:not(:focus){display:block;position:absolute;left:-20000px}
+ #library[open]>summary svg{transform:rotate(180deg)}
+ .landing .ld-filter{flex-wrap:wrap}
+ .landing .ld-filter>label{min-width:0}
+ .landing .ld-filter button{min-height:36px}
+}
+@media screen and (max-width:600px) {
+ .landing table.bk-matrix{table-layout:fixed;font-size:14px!important;line-height:1.35}
+ .landing table.bk-matrix th:first-child{width:35%;padding-left:5px}
+ .landing table.bk-matrix :is(td,th){padding:8px 1px}
+}

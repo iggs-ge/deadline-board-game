@@ -31,3 +31,33 @@
 @media(min-width:1050px){.tablegame .order{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .tablegame .live-status{padding:10px;background:#121e2c;border-radius:10px;color:#fff;font-size:14px;margin-bottom:10px}.tablegame .live-status button{padding:6px 12px;flex-shrink:0}
 @media(max-width:760px){.tablegame .live-status{position:sticky;top:0;z-index:5;border:1px solid #56718b}}
+
+.tablegame :is(button,summary,a,[tabindex]):focus-visible{outline:3px solid #ffcf71;outline-offset:3px}
+.tablegame main h1{scroll-margin-top:90px}
+.tablegame main :is(button,summary){scroll-margin-block:110px 28px}
+
+.tablegame .lesson-coach{border:1px solid #3d8378;border-radius:14px;padding:16px 20px;background:#102a2a;margin:16px 0;scroll-margin:18px}
+.tablegame .lesson-coach strong{color:var(--mint);font-size:15px}
+.tablegame .lesson-coach p{color:#e4edee;font-size:16px;line-height:1.5;margin:8px 0}
+.tablegame .lesson-coach .row{flex-wrap:wrap;gap:10px;justify-content:flex-start}
+.tablegame .lesson-coach details{margin:8px 0 0}
+.tablegame .lesson-coach summary{cursor:pointer}
+
+.tablegame details.score-history{margin:10px 0;padding:12px 14px;background:#142233;border:1px solid #3b505c;border-radius:10px}
+.tablegame .score-history summary{font-size:14px;color:#b6e9d8;cursor:pointer}
+.tablegame .score-history ol{padding:0;list-style:none}
+.tablegame .score-history li{padding:12px 0;font-size:14px;border-top:1px solid #3b505c}
+.tablegame .score-history li div{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tablegame .score-history li span{background:#273748;color:white;border-radius:4px;padding:4px 8px;font-variant-numeric:tabular-nums}
+.tablegame .score-history li div:nth-of-type(2) span{color:#9cedcf;background:#133332}
+
+/* Keep the specialty visible after a player covers the square. */
+.tablegame .ticket .slots > span{width:36px;height:40px;line-height:1.1;align-content:center}
+.tablegame .ticket .slots .owned em{font:inherit;font-size:12px}
+.tablegame .ticket .slots .owned b{font-size:14px}
+
+.tablegame .score-history .score-lines{margin:8px 0 0;padding:0;border:none;background:none}
+.tablegame .score-history .score-lines summary{min-height:32px;line-height:1.5;padding:5px 0;cursor:pointer}
+.tablegame .score-lines section{border-left:2px solid #608589;padding:0 0 0 12px;margin:12px 0;overflow-wrap:anywhere}
+.tablegame .score-lines p{line-height:1.5;margin:3px 0}
+.tablegame .score-lines .score-company{color:#9cedcf}

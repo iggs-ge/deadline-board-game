@@ -1,0 +1,657 @@
+{
+  "setup": [
+    [
+      4,
+      9,
+      0,
+      2
+    ],
+    [
+      4,
+      15,
+      2,
+      2
+    ],
+    [
+      4,
+      21,
+      3,
+      2
+    ],
+    [
+      5,
+      27,
+      3,
+      2
+    ],
+    [
+      5,
+      32,
+      4,
+      1
+    ],
+    [
+      5,
+      38,
+      5,
+      1
+    ],
+    [
+      5,
+      44,
+      6,
+      1
+    ]
+  ],
+  "roles": [
+    "Front-End",
+    "Back-End",
+    "Database",
+    "DevOps",
+    "QA",
+    "Product Owner",
+    "Team Lead",
+    "Junior Developer",
+    "Agile Coach"
+  ],
+  "jobs": [
+    {
+      "name": "Login Form",
+      "cost": [
+        "FE",
+        "FE"
+      ]
+    },
+    {
+      "name": "Button Component",
+      "cost": [
+        "FE",
+        "FE"
+      ]
+    },
+    {
+      "name": "Modal Dialog",
+      "cost": [
+        "FE",
+        "FE"
+      ]
+    },
+    {
+      "name": "Form Validation",
+      "cost": [
+        "FE",
+        "FE"
+      ]
+    },
+    {
+      "name": "REST Endpoint",
+      "cost": [
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "API Handler",
+      "cost": [
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Auth Middleware",
+      "cost": [
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Error Handler",
+      "cost": [
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Table Schema",
+      "cost": [
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "Index Creation",
+      "cost": [
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "View Definition",
+      "cost": [
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "CI Pipeline",
+      "cost": [
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Docker Config",
+      "cost": [
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Env Setup",
+      "cost": [
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Card Component",
+      "cost": [
+        "FE",
+        "Any"
+      ]
+    },
+    {
+      "name": "Data Fetcher",
+      "cost": [
+        "BE",
+        "Any"
+      ]
+    },
+    {
+      "name": "Stored Proc",
+      "cost": [
+        "DB",
+        "Any"
+      ]
+    },
+    {
+      "name": "Deploy Script",
+      "cost": [
+        "DO",
+        "Any"
+      ]
+    },
+    {
+      "name": "Unit Tests",
+      "cost": [
+        "Any",
+        "Any"
+      ]
+    },
+    {
+      "name": "Integration Test",
+      "cost": [
+        "Any",
+        "Any"
+      ]
+    },
+    {
+      "name": "Dashboard Widget",
+      "cost": [
+        "FE",
+        "FE",
+        "Any"
+      ]
+    },
+    {
+      "name": "Navigation Menu",
+      "cost": [
+        "FE",
+        "FE",
+        "BE"
+      ]
+    },
+    {
+      "name": "User Profile UI",
+      "cost": [
+        "FE",
+        "FE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Search Results",
+      "cost": [
+        "FE",
+        "FE",
+        "DB"
+      ]
+    },
+    {
+      "name": "CRUD Service",
+      "cost": [
+        "BE",
+        "BE",
+        "DB"
+      ]
+    },
+    {
+      "name": "Auth Service",
+      "cost": [
+        "BE",
+        "BE",
+        "DO"
+      ]
+    },
+    {
+      "name": "Cache Layer",
+      "cost": [
+        "BE",
+        "BE",
+        "DB"
+      ]
+    },
+    {
+      "name": "Query Builder",
+      "cost": [
+        "DB",
+        "DB",
+        "BE"
+      ]
+    },
+    {
+      "name": "Data Migration",
+      "cost": [
+        "DB",
+        "DB",
+        "DO"
+      ]
+    },
+    {
+      "name": "Backup System",
+      "cost": [
+        "DO",
+        "DO",
+        "DB"
+      ]
+    },
+    {
+      "name": "Monitoring Setup",
+      "cost": [
+        "DO",
+        "DO",
+        "BE"
+      ]
+    },
+    {
+      "name": "Landing Page",
+      "cost": [
+        "FE",
+        "FE",
+        "FE"
+      ]
+    },
+    {
+      "name": "Microservice",
+      "cost": [
+        "BE",
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Data Warehouse",
+      "cost": [
+        "DB",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "K8s Cluster",
+      "cost": [
+        "DO",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Feature Flag",
+      "cost": [
+        "FE",
+        "BE",
+        "Any"
+      ]
+    },
+    {
+      "name": "User Portal",
+      "cost": [
+        "FE",
+        "FE",
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Admin Panel",
+      "cost": [
+        "FE",
+        "FE",
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Report Generator",
+      "cost": [
+        "FE",
+        "FE",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "Analytics View",
+      "cost": [
+        "FE",
+        "FE",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "Data Pipeline",
+      "cost": [
+        "BE",
+        "BE",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "Event Processor",
+      "cost": [
+        "BE",
+        "BE",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "CD Pipeline",
+      "cost": [
+        "BE",
+        "BE",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "API Gateway",
+      "cost": [
+        "BE",
+        "BE",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "ETL Process",
+      "cost": [
+        "DB",
+        "DB",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Backup Automation",
+      "cost": [
+        "DB",
+        "DB",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Real-time Dashboard",
+      "cost": [
+        "FE",
+        "FE",
+        "FE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Interactive Charts",
+      "cost": [
+        "FE",
+        "FE",
+        "FE",
+        "DB"
+      ]
+    },
+    {
+      "name": "Service Mesh",
+      "cost": [
+        "BE",
+        "BE",
+        "BE",
+        "DO"
+      ]
+    },
+    {
+      "name": "Query Optimizer",
+      "cost": [
+        "DB",
+        "DB",
+        "DB",
+        "BE"
+      ]
+    },
+    {
+      "name": "Full Stack Form",
+      "cost": [
+        "FE",
+        "BE",
+        "DB",
+        "DO"
+      ]
+    },
+    {
+      "name": "Notification System",
+      "cost": [
+        "FE",
+        "BE",
+        "DB",
+        "Any"
+      ]
+    },
+    {
+      "name": "Search Engine",
+      "cost": [
+        "FE",
+        "BE",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "Deployment System",
+      "cost": [
+        "BE",
+        "DB",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Content Manager",
+      "cost": [
+        "FE",
+        "FE",
+        "BE",
+        "DB"
+      ]
+    },
+    {
+      "name": "Log Aggregator",
+      "cost": [
+        "BE",
+        "DB",
+        "DB",
+        "DO"
+      ]
+    },
+    {
+      "name": "Enterprise Portal",
+      "cost": [
+        "FE",
+        "FE",
+        "FE",
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Customer Dashboard",
+      "cost": [
+        "FE",
+        "FE",
+        "FE",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "API Platform",
+      "cost": [
+        "FE",
+        "FE",
+        "BE",
+        "BE",
+        "BE"
+      ]
+    },
+    {
+      "name": "Data Lake",
+      "cost": [
+        "BE",
+        "BE",
+        "DB",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "ML Pipeline",
+      "cost": [
+        "BE",
+        "BE",
+        "DB",
+        "DB",
+        "DO"
+      ]
+    },
+    {
+      "name": "Orchestration",
+      "cost": [
+        "BE",
+        "BE",
+        "DB",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "E-commerce Cart",
+      "cost": [
+        "FE",
+        "FE",
+        "BE",
+        "BE",
+        "DB"
+      ]
+    },
+    {
+      "name": "Auth Platform",
+      "cost": [
+        "FE",
+        "BE",
+        "BE",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "Monitoring Suite",
+      "cost": [
+        "FE",
+        "BE",
+        "BE",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Full Stack App",
+      "cost": [
+        "FE",
+        "BE",
+        "DB",
+        "DO",
+        "Any"
+      ]
+    },
+    {
+      "name": "Platform Overhaul",
+      "cost": [
+        "FE",
+        "FE",
+        "BE",
+        "BE",
+        "DB",
+        "DB"
+      ]
+    },
+    {
+      "name": "Cloud Migration",
+      "cost": [
+        "BE",
+        "BE",
+        "DB",
+        "DB",
+        "DO",
+        "DO"
+      ]
+    },
+    {
+      "name": "Enterprise System",
+      "cost": [
+        "FE",
+        "FE",
+        "BE",
+        "BE",
+        "DB",
+        "DO"
+      ]
+    },
+    {
+      "name": "Digital Transform",
+      "cost": [
+        "FE",
+        "FE",
+        "BE",
+        "DB",
+        "DB",
+        "DO",
+        "DO"
+      ]
+    }
+  ],
+  "assets": {
+    "public/Deadline-rules.pdf": "f09906a66cdc9f9f5f54a4cd9392a5c69e637448709ca59b5e745bd0860aff9d",
+    "public/Deadline-play-kit.pdf": "3a9e94dfa2d7fa7006f1b5890499a79780fb04997b9a09390ddc9287530992a3",
+    "public/Deadline-table-guide.pdf": "2e65b84485451b3c0e3e716aa12645d7235079862d25799f0cb65160334f566c"
+  }
+}

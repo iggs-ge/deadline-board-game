@@ -25,8 +25,8 @@ export default function Practice(){
   function restart(n:number){setSeed(n);save([first(n)]);setHint(false);setSaved(null)}
   const last=notes.find(x=>!x.startsWith('Release'));
   return <main className="lab">
-    <header><a href="./" className="labbrand"><Braces/>DEADLINE</a><span>Practice room</span>
-      <a href="./#playbook" target="_blank" rel="noreferrer">Rules ↗</a><a href="?view=play">Play with friends →</a></header>
+    <header><a href="?standard" className="labbrand"><Braces/>DEADLINE</a><span>Practice · Standard rules</span>
+      <a href="?standard#playbook" target="_blank" rel="noreferrer">Rules ↗</a><a href="?view=play&standard">Play with friends →</a></header>
     <div className="labbar"><b>SPRINT {round(s)+1} / 9</b><span>{end?'Final scores':'Turn '+(Math.floor(s.turn/4)%2+1)+' of 2 each'}</span>
       <div className="labticks">{roles.map((_,i)=><i key={i} className={i<=round(s)?'lit':''}/>)}</div>
       <button disabled={history.length===1} onClick={()=>{save(history.slice(0,-1));setHint(false)}}><Undo2 size={16}/> Undo</button>
